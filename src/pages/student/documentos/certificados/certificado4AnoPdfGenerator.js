@@ -504,7 +504,7 @@ export const imprimirCertificado4toAno = async (estudianteId, blockchainData = {
 
     page.drawText("JOHN ILLIMANI", { x: CONTENT_CENTER_X - fontBold.widthOfTextAtSize("JOHN ILLIMANI", 8.5) / 2, y: cursorY - 10, size: 8.5, font: fontBold, color: COLOR_TEXT });
     page.drawText("COORDINADOR ACADÉMICO ACTAS", { x: CONTENT_CENTER_X - fontBold.widthOfTextAtSize("COORDINADOR ACADÉMICO ACTAS", 7.5) / 2, y: cursorY - 19, size: 7.5, font: fontBold, color: COLOR_TEXT });
-    page.drawText("E.S.F.M.T.H. EL ALTO", { x: CONTENT_CENTER_X - fontBold.widthOfTextAtSize("E.S.F.M.T.H. EL ALTO", 7.5) / 2, y: cursorY - 27, size: 7.5, font: fontBold, color: COLOR_TEXT });
+    page.drawText("JILCH", { x: CONTENT_CENTER_X - fontBold.widthOfTextAtSize("JILCH", 7.5) / 2, y: cursorY - 27, size: 7.5, font: fontBold, color: COLOR_TEXT });
 
     // CÓDIGO PDF417 BLOCKCHAIN EN EL LADO INFERIOR IZQUIERDO
     const pdf417X = MARGIN_LEFT;
