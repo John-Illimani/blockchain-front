@@ -208,7 +208,7 @@ export const imprimirCertificado1erAno = async (estudianteId, blockchainData = {
     // 2. ENCABEZADO DE ATRIBUCIONES (JUSTIFICADO A LA DERECHA)
     const headerWidth = 310;
     const headerX = RIGHT_X - headerWidth;
-    const tokensHeader = plainTokens("LA DIRECCIÓN ACADÉMICA Y COORDINACIÓN ACADÉMICA IEPC - PEC DE LA ESCUELA SUPERIOR DE FORMACIÓN DE MAESTRAS Y MAESTROS TECNOLÓGICO Y HUMANÍSTICO EL ALTO, EN USO DE SUS ATRIBUCIONES:", font);
+    const tokensHeader = plainTokens("LA DIRECCIÓN ACADÉMICA Y COORDINACIÓN ACADÉMICA ILLIMANI DE LA ESCUELA SUPERIOR DE FORMACIÓN DE MAESTRAS Y MAESTROS TECNOLÓGICO Y HUMANÍSTICO EL ALTO, EN USO DE SUS ATRIBUCIONES:", font);
 
     cursorY = drawJustifiedParagraph(page, tokensHeader, {
       x: headerX,
@@ -237,7 +237,7 @@ export const imprimirCertificado1erAno = async (estudianteId, blockchainData = {
       ...boldTokens(codReg, fontBold),
       ...plainTokens(" de la especialidad de ", font),
       ...boldTokens(especialidadEstudiante.toUpperCase(), fontBold),
-      ...plainTokens(" de la Escuela Superior de Formación de Maestras y Maestros Tecnológico y Humanístico El Alto, según registro que cursa en los archivos de la Coordinación Académica de Investigación Educativa y Producción de Conocimientos - Práctica Educativa Comunitaria (IEPC - PEC), se encuentra la documentación:", font)
+      ...plainTokens(" de la Escuela Superior de Formación de Maestras y Maestros Tecnológico y Humanístico El Alto, según registro que cursa en los archivos de la Coordinación Académica de Investigación Educativa y Producción de Conocimientos - Práctica Educativa Comunitaria (ILLIMANI), se encuentra la documentación:", font)
     ];
 
     cursorY = drawJustifiedParagraph(page, tokensCertifica, {
@@ -364,7 +364,7 @@ export const imprimirCertificado1erAno = async (estudianteId, blockchainData = {
     const tokensAprob = [
       ...plainTokens("Por lo tanto, el/la estudiante cuenta con la ", font),
       ...boldTokens("APROBACIÓN", fontBold),
-      ...plainTokens(` en la Investigación Educativa y Producción de Conocimientos - Práctica Educativa Comunitaria (IEPC - PEC) en fase anual de la gestión académica ${ano}, que cursa en los archivos institucionales.`, font)
+      ...plainTokens(` en la Investigación Educativa y Producción de Conocimientos - Práctica Educativa Comunitaria (ILLIMANI) en fase anual de la gestión académica ${ano}, que cursa en los archivos institucionales.`, font)
     ];
 
     cursorY = drawJustifiedParagraph(page, tokensAprob, {

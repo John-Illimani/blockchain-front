@@ -209,7 +209,7 @@ export const CONFIGURACION_FICHAS = {
         ]
       },
       {
-        etapa: "Durante la PEC (Concreción curricular e investigación educativa en el marco de la práctica educativa comunitaria)",
+        etapa: "Durante la gestion  (Concreción curricular e investigación educativa en el marco de la práctica educativa comunitaria)",
         criterios: [
           { key: "responsabilidad_puntualidad", label: "Demuestra responsabilidad y puntualidad en el desarrollo de la práctica educativa comunitaria y del proceso investigativo en la UE/CEA/CEE." },
           { key: "iniciativa_creatividad", label: "Manifiesta iniciativa, creatividad y dominio en la concreción curricular y en las actividades vinculadas al diagnóstico socioparticipativo." },
@@ -286,8 +286,8 @@ export const CONFIGURACION_FICHAS = {
     criterios: [
       { key: "antes_pec_pdc", label: "Antes de la PEC: Presenta PDC y guía de concreción clara", min: 1, max: 100 },
       { key: "antes_pec_pdc", label: "Antes de la PEC: Presenta PDC y guía de concreción clara", min: 1, max: 100 },
-      { key: "durante_pec_desempeno", label: "Durante la PEC: Responsabilidad, puntualidad y creatividad", min: 1, max: 100 },
-      { key: "durante_pec_tecnicas", label: "Durante la PEC: Aplicación pertinente de instrumentos", min: 1, max: 100 }
+      { key: "durante_pec_desempeno", label: "Durante la gestion : Responsabilidad, puntualidad y creatividad", min: 1, max: 100 },
+      { key: "durante_pec_tecnicas", label: "Durante la gestion : Aplicación pertinente de instrumentos", min: 1, max: 100 }
     ],
     calculados: ["puntaje_final", "promedio_literal"],
     tieneRecomendaciones: true

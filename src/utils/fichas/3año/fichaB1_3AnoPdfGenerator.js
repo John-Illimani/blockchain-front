@@ -413,7 +413,7 @@ export const imprimirFichaB1_3erAno = async (estudianteId) => {
     });
 
     const yE2Center = (bottomGrupo1 + bottomGrupo2) / 2;
-    const e2Lines = ["Durante la PEC:", "Concreción curricular", "e investigación", "educativa en el", "marco de la Práctica", "Educativa", "Comunitaria."];
+    const e2Lines = ["Durante la gestion :", "Concreción curricular", "e investigación", "educativa en el", "marco de la Práctica", "Educativa", "Comunitaria."];
     e2Lines.forEach((l, idx) => {
       const w = fontBold.widthOfTextAtSize(l, 7);
       page.drawText(l, { x: colX[0] + colWidths[0] / 2 - w / 2, y: yE2Center + 22 - idx * 8, size: 7, font: fontBold, color: COLOR_TEXT });

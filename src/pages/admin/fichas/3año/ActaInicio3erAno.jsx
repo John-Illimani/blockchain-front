@@ -321,9 +321,9 @@ export const ActaInicio3erAno = ({ isOpen, onClose, fichaData, setFichaData, lis
                 </div>
               </div>
 
-              {/* DATOS DE LA IEPC - PEC */}
+              {/* DATOS DE LA ILLIMANI */}
               <div className="bg-white p-4 rounded-2xl border border-slate-200 space-y-3">
-                <span className="font-extrabold text-[#801B28] uppercase text-[11px] block">DATOS DE LA IEPC - PEC</span>
+                <span className="font-extrabold text-[#801B28] uppercase text-[11px] block">DATOS DE LA ILLIMANI</span>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label className="block font-bold text-slate-700 text-[10px] mb-1">Departamento:</label>

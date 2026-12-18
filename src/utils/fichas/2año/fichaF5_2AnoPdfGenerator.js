@@ -35,7 +35,7 @@ const ETAPAS_F5 = [
     ]
   },
   {
-    etapa: "Durante la PEC\nConcreción curricular e investigación educativa en el marco de la práctica educativa comunitaria",
+    etapa: "Durante la gestion \nConcreción curricular e investigación educativa en el marco de la práctica educativa comunitaria",
     criterios: [
       { key: "f5_criterio_3", obsKey: "f5_obs_3", text: "Demuestra responsabilidad y puntualidad en el desarrollo de la práctica educativa comunitaria y del proceso investigativo en la UE/CEA/CEE." },
       { key: "f5_criterio_4", obsKey: "f5_obs_4", text: "Manifiesta iniciativa, creatividad y dominio en la concreción curricular y en las actividades vinculadas al diagnóstico socioparticipativo." },

@@ -387,7 +387,7 @@ export const imprimirActaConformacion2doAno = async (estudianteId) => {
     cursorY -= 14;
 
     const bullets = [
-      'Implementar procesos de investigación educativa y producción de conocimientos durante la PEC de la presente gestión en la UE/CEA/CEE asignada.',
+      'Implementar procesos de investigación educativa y producción de conocimientos Durante la gestion  de la presente gestión en la UE/CEA/CEE asignada.',
       'Cumplir con responsabilidad, puntualidad y de manera comunitaria las actividades previstas de la práctica educativa comunitaria.',
       'El equipo comunitario, asume el compromiso de trabajo hasta concluir las actividades planificadas de la ACTAS de la presente gestión.',
     ];

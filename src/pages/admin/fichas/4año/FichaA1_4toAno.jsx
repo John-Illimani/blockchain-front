@@ -388,7 +388,7 @@ export const FichaA1_4toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
                           />
                         </div>
                         <div>
-                          <label className="block text-[9px] font-bold text-slate-600 mb-1">Aplicación de técnicas e instrumentos de investigación (Durante la PEC)</label>
+                          <label className="block text-[9px] font-bold text-slate-600 mb-1">Aplicación de técnicas e instrumentos de investigación (Durante la gestion )</label>
                           <input
                             type="number"
                             min="0"
@@ -400,7 +400,7 @@ export const FichaA1_4toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
                           />
                         </div>
                         <div>
-                          <label className="block text-[9px] font-bold text-slate-600 mb-1">Orden, análisis, reflexión e interpretación de información (Durante la PEC)</label>
+                          <label className="block text-[9px] font-bold text-slate-600 mb-1">Orden, análisis, reflexión e interpretación de información (Durante la gestion )</label>
                           <input
                             type="number"
                             min="0"

@@ -23,9 +23,9 @@ export const FichaB1_3erAno = ({ isOpen, onClose, fichaData, setFichaData, lista
   ];
 
   const criteriosDurante = [
-    { key: 'c3', obsKey: 'obs_c3', etapa: 'Durante la PEC', label: 'Demuestra responsabilidad y puntualidad en el desarrollo de la Práctica Educativa Comunitaria y del proceso investigativo en la UE/CEA/CEE.' },
-    { key: 'c4', obsKey: 'obs_c4', etapa: 'Durante la PEC', label: 'Manifiesta iniciativa, creatividad y dominio en la concreción curricular y en las actividades vinculadas al diagnóstico socioparticipativo.' },
-    { key: 'c5', obsKey: 'obs_c5', etapa: 'Durante la PEC', label: 'Aplica técnicas e instrumentos de investigación de manera pertinente para la identificación, análisis y priorización de necesidades, problemas y/o potencialidades.' }
+    { key: 'c3', obsKey: 'obs_c3', etapa: 'Durante la gestion ', label: 'Demuestra responsabilidad y puntualidad en el desarrollo de la Práctica Educativa Comunitaria y del proceso investigativo en la UE/CEA/CEE.' },
+    { key: 'c4', obsKey: 'obs_c4', etapa: 'Durante la gestion ', label: 'Manifiesta iniciativa, creatividad y dominio en la concreción curricular y en las actividades vinculadas al diagnóstico socioparticipativo.' },
+    { key: 'c5', obsKey: 'obs_c5', etapa: 'Durante la gestion ', label: 'Aplica técnicas e instrumentos de investigación de manera pertinente para la identificación, análisis y priorización de necesidades, problemas y/o potencialidades.' }
   ];
 
   const todosCriterios = [...criteriosAntes, ...criteriosDurante];
@@ -343,10 +343,10 @@ export const FichaB1_3erAno = ({ isOpen, onClose, fichaData, setFichaData, lista
                   {criteriosAntes.map(renderCriterioCard)}
                 </div>
 
-                {/* SECCIÓN 2: DURANTE LA PEC */}
+                {/* SECCIÓN 2: Durante la gestion  */}
                 <div className="space-y-3 pt-2">
                   <span className="font-black text-[#801B28] text-[11px] uppercase tracking-wide block bg-rose-50/80 p-2 rounded-xl border border-rose-100">
-                    DURANTE LA PEC
+                    Durante la gestion 
                   </span>
                   {criteriosDurante.map(renderCriterioCard)}
                 </div>
