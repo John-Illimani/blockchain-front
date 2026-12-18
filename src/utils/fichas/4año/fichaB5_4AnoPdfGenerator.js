@@ -201,7 +201,7 @@ export const imprimirFichaB5_4toAno = async (estudianteId) => {
     cursorY -= 16;
 
     // SUBTÍTULO / INSTRUCTIVO (SIN NEGRITA)
-    const subTitle = "La o el docente guía realiza seguimiento a cada integrante del ECTG antes de la finalización de la PEC, valorando la dimensión formativa, el dominio teórico-metodológico, la concreción y la capacidad de proponer mejoras.";
+    const subTitle = "La o el docente guía realiza seguimiento a cada integrante del ECTG antes de la finalización de las tareas, valorando la dimensión formativa, el dominio teórico-metodológico, la concreción y la capacidad de proponer mejoras.";
     const subTitleLines = wrapText(subTitle, font, 8.5, CONTENT_WIDTH);
     subTitleLines.forEach((l) => {
       page.drawText(l, {

@@ -376,7 +376,7 @@ export const FichaA1_4toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
 
                       <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                         <div>
-                          <label className="block text-[9px] font-bold text-slate-600 mb-1">Diseño y validación de técnicas e instrumentos (Antes de la PEC)</label>
+                          <label className="block text-[9px] font-bold text-slate-600 mb-1">Diseño y validación de técnicas e instrumentos (Antes de las tareas)</label>
                           <input
                             type="number"
                             min="0"

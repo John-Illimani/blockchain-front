@@ -409,7 +409,7 @@ export const imprimirActaConformacion2doAno = async (estudianteId) => {
 
     const parrafosFinales = [
       'En prueba de consentimiento, de manera voluntaria se firma en señal de conformidad y cumplimiento a un solo efecto, el incumplimiento será resuelto de acuerdo a normativa vigente.',
-      'El incumplimiento de cualquiera de los compromisos anteriores resultará en la suspensión y reprobación de la PEC.'
+      'El incumplimiento de cualquiera de los compromisos anteriores resultará en la suspensión y reprobación de las tareas.'
     ];
 
     parrafosFinales.forEach((texto, idx) => {

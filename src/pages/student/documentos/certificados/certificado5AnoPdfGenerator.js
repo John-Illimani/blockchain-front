@@ -270,7 +270,7 @@ export const imprimirCertificado5toAno = async (estudianteId, blockchainData = {
     let cX = [MARGIN_LEFT];
     for (let i = 0; i < colW.length; i++) cX.push(cX[i] + colW[i]);
 
-    // FILA SUPERIOR: EVALUACIÓN DE LA PEC
+    // FILA SUPERIOR: EVALUACIÓN de las tareas
     const secTopY = cursorY;
     const secH = 16;
     fillRect(page, MARGIN_LEFT, secTopY, CONTENT_WIDTH, secH, COLOR_TABLE_HEADER);
@@ -279,7 +279,7 @@ export const imprimirCertificado5toAno = async (estudianteId, blockchainData = {
     vLine(page, MARGIN_LEFT, secTopY, secTopY - secH);
     vLine(page, RIGHT_X, secTopY, secTopY - secH);
 
-    const txtSecHeader = "EVALUACIÓN DE LA PEC";
+    const txtSecHeader = "EVALUACIÓN de las tareas";
     page.drawText(txtSecHeader, { x: CONTENT_CENTER_X - (fontBold.widthOfTextAtSize(txtSecHeader, 8.5) / 2), y: secTopY - 11, size: 8.5, font: fontBold, color: COLOR_TEXT });
 
     cursorY -= secH;

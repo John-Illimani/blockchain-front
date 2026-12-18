@@ -10,12 +10,12 @@ export const Centralizador2doAno = ({ isOpen, onClose, fichaData, setFichaData, 
   const config = CONFIGURACION_FICHAS[codigoFicha];
 
   const camposNotas = [
-    { key: 'nota_f1', label: 'Plan de acción e instrumentos de diagnóstico debidamente validados', ficha: 'F-1', etapa: 'ETAPA PREPARATORIA (ANTES DE LA PEC)' },
+    { key: 'nota_f1', label: 'Plan de acción e instrumentos de diagnóstico debidamente validados', ficha: 'F-1', etapa: 'ETAPA PREPARATORIA (ANTES de las tareas)' },
     { key: 'nota_f2', label: 'Asistencia a la Práctica Educativa Comunitaria (PEC). F-2 100%', ficha: 'F-2', etapa: 'ETAPA DE EJECUCIÓN (Durante la gestion )' },
     { key: 'nota_f3', label: 'Instrumentos de investigación educativa aplicados en cada espacio geográfico', ficha: 'F-3', etapa: 'ETAPA DE EJECUCIÓN (Durante la gestion )' },
     { key: 'nota_f4', label: 'Apoyo y seguimiento del Docente Guía de UE/CEA/CEE en la Concreción Curricular', ficha: 'F-4', etapa: 'ETAPA DE EJECUCIÓN (Durante la gestion )' },
     { key: 'nota_f5', label: 'Valoración de la/el Docente Acompañante de la o/UA', ficha: 'F-5', etapa: 'ETAPA DE EJECUCIÓN (Durante la gestion )' },
-    { key: 'nota_f6', label: 'Valoración del documento Diagnóstico Socioeducativo', ficha: 'F-6', etapa: 'ETAPA DE PRODUCCIÓN (DESPUÉS DE LA PEC)' }
+    { key: 'nota_f6', label: 'Valoración del documento Diagnóstico Socioeducativo', ficha: 'F-6', etapa: 'ETAPA DE PRODUCCIÓN (DESPUÉS de las tareas)' }
   ];
 
   const [loading, setLoading] = useState(false);

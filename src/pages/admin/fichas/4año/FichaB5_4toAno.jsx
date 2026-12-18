@@ -273,7 +273,7 @@ export const FichaB5_4toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
 
               {/* AVISO */}
               <div className="bg-blue-50/80 p-3 rounded-2xl border border-blue-200 text-slate-700 text-[11px] leading-relaxed">
-                La o el docente guía realiza seguimiento a cada integrante del ECTG antes de la finalización de la PEC, valorando la dimensión formativa, el dominio teórico-metodológico, la concreción y la capacidad de proponer mejoras.
+                La o el docente guía realiza seguimiento a cada integrante del ECTG antes de la finalización de las tareas, valorando la dimensión formativa, el dominio teórico-metodológico, la concreción y la capacidad de proponer mejoras.
               </div>
 
               {/* CRITERIOS DE EVALUACIÓN CON 1 INPUT POR DIMENSIÓN */}

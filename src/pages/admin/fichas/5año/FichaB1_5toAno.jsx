@@ -325,11 +325,11 @@ export const FichaB1_5toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
                   </span>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                      <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha de inicio de la PEC:</label>
+                      <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha de inicio de las tareas:</label>
                       <input type="date" value={formData.fecha_inicio_pec} onChange={(e) => handleCampoChange('fecha_inicio_pec', e.target.value)} className="w-full border p-2 rounded-xl bg-white outline-none focus:border-[#801B28]" />
                     </div>
                     <div>
-                      <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha de conclusión de la PEC:</label>
+                      <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha de conclusión de las tareas:</label>
                       <input type="date" value={formData.fecha_conclusion_pec} onChange={(e) => handleCampoChange('fecha_conclusion_pec', e.target.value)} className="w-full border p-2 rounded-xl bg-white outline-none focus:border-[#801B28]" />
                     </div>
                     <div>

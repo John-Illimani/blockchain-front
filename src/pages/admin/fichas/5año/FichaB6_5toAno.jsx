@@ -274,7 +274,7 @@ export const FichaB6_5toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
 
              
               <div className="bg-blue-50/80 p-3 rounded-2xl border border-blue-200 text-slate-700 text-[11px] leading-relaxed">
-                La/el docente acompañante de o/UA realiza seguimiento a la/el estudiante practicante, evaluando los criterios descritos por lo menos 2 veces durante el desarrollo de la PEC.
+                La/el docente acompañante de o/UA realiza seguimiento a la/el estudiante practicante, evaluando los criterios descritos por lo menos 2 veces durante el desarrollo de las tareas.
               </div>
 
               {/* MATRIZ DE CRITERIOS DE EVALUACIÓN (3 INPUTS POR DIMENSIÓN) */}

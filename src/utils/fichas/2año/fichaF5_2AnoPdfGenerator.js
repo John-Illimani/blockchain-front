@@ -28,7 +28,7 @@ const BORDER = 1;
 // Estructura de las Etapas y Criterios Fijos
 const ETAPAS_F5 = [
   {
-    etapa: "Antes de la PEC\nPlanificación y organización para la concreción curricular",
+    etapa: "Antes de las tareas\nPlanificación y organización para la concreción curricular",
     criterios: [
       { key: "f5_criterio_1", obsKey: "f5_obs_1", text: "Presenta el Plan de Desarrollo Curricular y otros documentos de apoyo requeridos para el desarrollo de la práctica." },
       { key: "f5_criterio_2", obsKey: "f5_obs_2", text: "Elabora la guía de concreción del PDC de manera clara, precisa y coherente con el proceso formativo." }

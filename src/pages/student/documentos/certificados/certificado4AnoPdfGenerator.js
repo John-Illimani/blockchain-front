@@ -358,7 +358,7 @@ export const imprimirCertificado4toAno = async (estudianteId, blockchainData = {
     // ETAPA 1
     const stage1TopY = currentY;
     let stage1H = 0;
-    stage1H += drawRowDynamic("Técnicas e instrumentos de investigación.", "Desempeño en el proceso de la PEC.", "Ficha A-1", nA1);
+    stage1H += drawRowDynamic("Técnicas e instrumentos de investigación.", "Desempeño en el proceso de las tareas.", "Ficha A-1", nA1);
     stage1H += drawRowDynamic("Elaboración de planes de desarrollo curricular (PDC).", "PDC elaborados por cada integrante.", "Ficha A-2", nA2);
 
     hLine(page, MARGIN_LEFT, cX[1], currentY);

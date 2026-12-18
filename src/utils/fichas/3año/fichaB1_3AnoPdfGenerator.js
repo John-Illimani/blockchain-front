@@ -406,7 +406,7 @@ export const imprimirFichaB1_3erAno = async (estudianteId) => {
 
     // TEXTO CENTRADO DE LAS ETAPAS
     const yE1Center = (topGrupo1 + bottomGrupo1) / 2;
-    const e1Lines = ["Antes de la PEC:", "Planificación y", "organización para la", "concreción curricular."];
+    const e1Lines = ["Antes de las tareas:", "Planificación y", "organización para la", "concreción curricular."];
     e1Lines.forEach((l, idx) => {
       const w = fontBold.widthOfTextAtSize(l, 7.5);
       page.drawText(l, { x: colX[0] + colWidths[0] / 2 - w / 2, y: yE1Center + 12 - idx * 9, size: 7.5, font: fontBold, color: COLOR_TEXT });

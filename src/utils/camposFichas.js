@@ -202,7 +202,7 @@ export const CONFIGURACION_FICHAS = {
     tieneLugarFecha: false,
     criteriosEtapas: [
       {
-        etapa: "Antes de la PEC (Planificación y organización para la concreción curricular)",
+        etapa: "Antes de las tareas (Planificación y organización para la concreción curricular)",
         criterios: [
           { key: "presenta_pdc", label: "Presenta el Plan de Desarrollo Curricular y otros documentos de apoyo requeridos para el desarrollo de la práctica." },
           { key: "guia_concrecion", label: "Elabora la guía de concreción del PDC de manera clara, precisa y coherente con el proceso formativo." }
@@ -284,8 +284,8 @@ export const CONFIGURACION_FICHAS = {
     docenteCampo: "docente_acompanante_id",
     tieneLugarFecha: true,
     criterios: [
-      { key: "antes_pec_pdc", label: "Antes de la PEC: Presenta PDC y guía de concreción clara", min: 1, max: 100 },
-      { key: "antes_pec_pdc", label: "Antes de la PEC: Presenta PDC y guía de concreción clara", min: 1, max: 100 },
+      { key: "antes_pec_pdc", label: "Antes de las tareas: Presenta PDC y guía de concreción clara", min: 1, max: 100 },
+      { key: "antes_pec_pdc", label: "Antes de las tareas: Presenta PDC y guía de concreción clara", min: 1, max: 100 },
       { key: "durante_pec_desempeno", label: "Durante la gestion : Responsabilidad, puntualidad y creatividad", min: 1, max: 100 },
       { key: "durante_pec_tecnicas", label: "Durante la gestion : Aplicación pertinente de instrumentos", min: 1, max: 100 }
     ],

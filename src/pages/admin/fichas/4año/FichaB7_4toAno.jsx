@@ -251,7 +251,7 @@ export const FichaB7_4toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
 
               {/* AVISO */}
               <div className="bg-blue-50/80 p-3 rounded-2xl border border-blue-200 text-slate-700 text-[11px] leading-relaxed">
-                El ECTG presenta un informe sobre los principales resultados del diagnóstico socioparticipativo, elaborado con apoyo de instrumentos de investigación y revisión documental. Se socializa a la comunidad educativa en la última semana de la PEC.
+                El ECTG presenta un informe sobre los principales resultados del diagnóstico socioparticipativo, elaborado con apoyo de instrumentos de investigación y revisión documental. Se socializa a la comunidad educativa en la última semana de las tareas.
               </div>
 
               {/* DATOS REFERENCIALES GENERALES */}

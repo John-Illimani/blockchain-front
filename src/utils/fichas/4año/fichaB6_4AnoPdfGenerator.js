@@ -160,7 +160,7 @@ export const imprimirFichaB6_4toAno = async (estudianteId) => {
     cursorY -= 8;
 
     // SUBTÍTULO INSTRUCTIVO
-    const subTitle = "La o el docente tutor/a acompañante debe realizar mínimamente dos seguimientos durante el desarrollo de la PEC. La ficha permite valorar avances, registrar observaciones y comprobar la respuesta del estudiante a las orientaciones recibidas.";
+    const subTitle = "La o el docente tutor/a acompañante debe realizar mínimamente dos seguimientos durante el desarrollo de las tareas. La ficha permite valorar avances, registrar observaciones y comprobar la respuesta del estudiante a las orientaciones recibidas.";
     const subTitleLines = wrapText(subTitle, font, 8.5, CONTENT_WIDTH);
     subTitleLines.forEach((l) => {
       page.drawText(l, {

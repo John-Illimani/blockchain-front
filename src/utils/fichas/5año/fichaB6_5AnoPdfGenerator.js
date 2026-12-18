@@ -211,7 +211,7 @@ export const imprimirFichaB6_5toAno = async (estudianteId) => {
     cursorY -= 18;
 
     // INSTRUCCIÓN SUPERIOR JUSTIFICADA
-    const instrText = "La/el docente acompañante de o/UA realiza seguimiento a la/el estudiante practicante, evaluando los criterios descritos por lo menos 2 veces durante el desarrollo de la PEC.";
+    const instrText = "La/el docente acompañante de o/UA realiza seguimiento a la/el estudiante practicante, evaluando los criterios descritos por lo menos 2 veces durante el desarrollo de las tareas.";
     const tokensInstr = plainTokens(instrText, font);
     cursorY = drawJustifiedParagraph(page, tokensInstr, {
       x: MARGIN_LEFT,

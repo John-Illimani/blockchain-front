@@ -305,9 +305,9 @@ export const imprimirFichaA1_4toAno = async (estudianteId) => {
 
     // ENCABEZADOS DE LAS COLUMNAS 2 A 5
     const otherHeaders = [
-      { text: "Diseño y validación de técnicas e instrumentos de investigación (Se evalúa antes de la PEC).", x: colX[1], w: colWidths[1] },
-      { text: "Aplicación de técnicas e instrumentos de investigación (Se evalúa durante el proceso de la PEC).", x: colX[2], w: colWidths[2] },
-      { text: "Orden, análisis, reflexión e interpretación de la información. (Se evalúa durante el proceso de la PEC).", x: colX[3], w: colWidths[3] },
+      { text: "Diseño y validación de técnicas e instrumentos de investigación (Se evalúa antes de las tareas).", x: colX[1], w: colWidths[1] },
+      { text: "Aplicación de técnicas e instrumentos de investigación (Se evalúa durante el proceso de las tareas).", x: colX[2], w: colWidths[2] },
+      { text: "Orden, análisis, reflexión e interpretación de la información. (Se evalúa durante el proceso de las tareas).", x: colX[3], w: colWidths[3] },
       { text: "Promedio", x: colX[4], w: colWidths[4] }
     ];
 

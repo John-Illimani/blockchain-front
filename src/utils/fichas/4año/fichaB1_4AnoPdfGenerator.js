@@ -207,7 +207,7 @@ export const imprimirFichaB1_4toAno = async (estudianteId) => {
     });
     cursorY -= 20;
 
-    const expText = "Para el llenado de la Ficha B-1 se debe verificar EL REGISTRO DE ASISTENCIA DE LA PEC (registro del estudiante).";
+    const expText = "Para el llenado de la Ficha B-1 se debe verificar EL REGISTRO DE ASISTENCIA de las tareas (registro del estudiante).";
     const expLines = wrapText(expText, font, 9, CONTENT_WIDTH);
     expLines.forEach((l) => {
       page.drawText(l, { x: MARGIN_LEFT, y: cursorY, size: 9, font, color: COLOR_TEXT });
@@ -517,7 +517,7 @@ export const imprimirFichaB1_4toAno = async (estudianteId) => {
 
     const normLines = [
       "La inasistencia a la PEC es motivo y/o causa para la retención en el año de formación:",
-      "Tres retrasos continuos o discontinuos se registrarán como una inasistencia, por tanto, queda automáticamente suspendido de la PEC.",
+      "Tres retrasos continuos o discontinuos se registrarán como una inasistencia, por tanto, queda automáticamente suspendido de las tareas.",
       "Se otorgará la licencia solo en casos excepcionales: embarazos, accidentes, cirugía y otros con respaldo documental que debe ser presentado oportunamente."
     ];
 

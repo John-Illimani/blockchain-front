@@ -278,7 +278,7 @@ export const imprimirFichaF2_1erAno = async (estudianteId) => {
     const subRow3Y = subRow2Y - 22;
 
     // --- FILA 1: Fechas de inicio y conclusión de PEC con líneas punteadas ---
-    page.drawText("Fecha de inicio de la PEC:", { x: MARGIN_LEFT + 8, y: subTableTop - 16, size: 9, font: fontBold, color: COLOR_TEXT });
+    page.drawText("Fecha de inicio de las tareas:", { x: MARGIN_LEFT + 8, y: subTableTop - 16, size: 9, font: fontBold, color: COLOR_TEXT });
     const fInicioVal = formatFecha(d.fecha_inicio_pec);
     const fInicioX = MARGIN_LEFT + 130;
     page.drawText(fInicioVal, { x: fInicioX, y: subTableTop - 16, size: 9, font: fontBold, color: COLOR_TEXT });

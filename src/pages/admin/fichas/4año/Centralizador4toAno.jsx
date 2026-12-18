@@ -14,7 +14,7 @@ export const Centralizador4toAno = ({ isOpen, onClose, fichaData, setFichaData, 
     {
       etapa: 'PLANIFICACIÓN Y ORGANIZACIÓN',
       filas: [
-        { actividad: 'Técnicas e instrumentos de investigación.', indicador: 'Desempeño en el proceso de la PEC.', instrumento: 'Ficha A-1', key: 'nota_a1' },
+        { actividad: 'Técnicas e instrumentos de investigación.', indicador: 'Desempeño en el proceso de las tareas.', instrumento: 'Ficha A-1', key: 'nota_a1' },
         { actividad: 'Elaboración de planes de desarrollo curricular (PDC).', indicador: 'PDC elaborados por cada integrante.', instrumento: 'Ficha A-2', key: 'nota_a2' }
       ]
     },

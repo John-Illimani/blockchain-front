@@ -395,10 +395,10 @@ export const imprimirFichaF2_2doAno = async (estudianteId) => {
     // Fechas
     const fechaInicio = formatFecha(d.fecha_inicio_pec);
     const y1 = fechasTop - 14;
-    page.drawText("Fecha inicio de la PEC:", { x: textX, y: y1, size: fs, font, color: COLOR_TEXT });
+    page.drawText("Fecha inicio de las tareas:", { x: textX, y: y1, size: fs, font, color: COLOR_TEXT });
     if (fechaInicio) {
       page.drawText(fechaInicio, {
-        x: textX + font.widthOfTextAtSize("Fecha inicio de la PEC: ", fs),
+        x: textX + font.widthOfTextAtSize("Fecha inicio de las tareas: ", fs),
         y: y1,
         size: fs,
         font: fontBold,
@@ -409,10 +409,10 @@ export const imprimirFichaF2_2doAno = async (estudianteId) => {
 
     const fechaConc = formatFecha(d.fecha_conclusion_pec);
     const y2 = fechasTop - 34;
-    page.drawText("Fecha conclusión de la PEC:", { x: textX, y: y2, size: fs, font, color: COLOR_TEXT });
+    page.drawText("Fecha conclusión de las tareas:", { x: textX, y: y2, size: fs, font, color: COLOR_TEXT });
     if (fechaConc) {
       page.drawText(fechaConc, {
-        x: textX + font.widthOfTextAtSize("Fecha conclusión de la PEC: ", fs),
+        x: textX + font.widthOfTextAtSize("Fecha conclusión de las tareas: ", fs),
         y: y2,
         size: fs,
         font: fontBold,

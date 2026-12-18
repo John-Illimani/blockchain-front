@@ -18,7 +18,7 @@ const FILAS_CENTRALIZADOR = [
   {
     etapaKey: "ETAPA\nPREPARATORIA\n(ANTES DE LA\nPEC)",
     etapaRows: 2,
-    actividad: "Plan de acción del equipo comunitario de la PEC.",
+    actividad: "Plan de acción del equipo comunitario de las tareas.",
     ficha: "F-1",
     fichaRows: 2,
     notaRows: 2,
@@ -364,7 +364,7 @@ export const imprimirCentralizador2doAno = async (estudianteId, blockchainData =
     const tableHeaderH = 22;
     fillRect(page, MARGIN_LEFT, tableTop, CONTENT_WIDTH, tableHeaderH, COLOR_TABLE_HEADER);
 
-    const seccionText = "EVALUACIÓN DE LA PEC DE SEGUNDO AÑO DE FORMACIÓN";
+    const seccionText = "EVALUACIÓN de las tareas DE SEGUNDO AÑO DE FORMACIÓN";
     const wHeaderMain = fontBold.widthOfTextAtSize(seccionText, 12);
     page.drawText(seccionText, {
       x: MARGIN_LEFT + CONTENT_WIDTH / 2 - wHeaderMain / 2,

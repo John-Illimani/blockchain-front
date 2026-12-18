@@ -219,7 +219,7 @@ export const FormularioFichaDinamico = ({ codigoFicha, fichaData, setFichaData, 
       
       // Centralizador 2do Año
       if (a.includes('2') || a.includes('SEGUNDO')) return [
-        { key: 'nota_f1', label: 'Plan de acción e instrumentos de diagnóstico debidamente validados', ficha: 'F-1', etapa: 'ETAPA PREPARATORIA (ANTES DE LA PEC)' },
+        { key: 'nota_f1', label: 'Plan de acción e instrumentos de diagnóstico debidamente validados', ficha: 'F-1', etapa: 'ETAPA PREPARATORIA (ANTES de las tareas)' },
         { key: 'nota_f2', label: 'Asistencia a la Práctica Educativa Comunitaria (PEC). F-2 100%', ficha: 'F-2', etapa: 'ETAPA DE EJECUCIÓN (DURANTE)' },
         { key: 'nota_f3', label: 'Instrumentos de investigación educativa aplicados en cada espacio geográfico', ficha: 'F-3', etapa: 'ETAPA DE EJECUCIÓN (DURANTE)' },
         { key: 'nota_f4', label: 'Apoyo y seguimiento del Docente Guía de UE/CEA/CEE en la Concreción Curricular', ficha: 'F-4', etapa: 'ETAPA DE EJECUCIÓN (DURANTE)' },
@@ -1080,7 +1080,7 @@ export const FormularioFichaDinamico = ({ codigoFicha, fichaData, setFichaData, 
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
               <div>
-                <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha inicio de la PEC:</label>
+                <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha inicio de las tareas:</label>
                 <input
                   type="text"
                   value={datosForm.fecha_inicio_pec || ''}
@@ -1090,7 +1090,7 @@ export const FormularioFichaDinamico = ({ codigoFicha, fichaData, setFichaData, 
                 />
               </div>
               <div>
-                <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha conclusión de la PEC:</label>
+                <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha conclusión de las tareas:</label>
                 <input
                   type="text"
                   value={datosForm.fecha_conclusion_pec || ''}
@@ -1207,7 +1207,7 @@ export const FormularioFichaDinamico = ({ codigoFicha, fichaData, setFichaData, 
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-3 bg-rose-50/50 p-3 rounded-2xl border border-rose-100">
               <div>
-                <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha inicio de la PEC:</label>
+                <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha inicio de las tareas:</label>
                 <input
                   type="text"
                   value={datosForm.fecha_inicio_pec || ''}
@@ -1218,7 +1218,7 @@ export const FormularioFichaDinamico = ({ codigoFicha, fichaData, setFichaData, 
               </div>
 
               <div>
-                <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha conclusión de la PEC:</label>
+                <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha conclusión de las tareas:</label>
                 <input
                   type="text"
                   value={datosForm.fecha_conclusion_pec || ''}

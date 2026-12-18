@@ -202,7 +202,7 @@ export const imprimirFichaB4_3erAno = async (estudianteId) => {
     cursorY -= 15;
 
     // INSTRUCCIÓN
-    const instTxt = "La o el docente guía realiza seguimiento a cada integrante del ECTG antes de la finalización de la PEC, valorando la dimensión formativa, el dominio teórico-metodológico, la concreción y la capacidad de proponer mejoras.";
+    const instTxt = "La o el docente guía realiza seguimiento a cada integrante del ECTG antes de la finalización de las tareas, valorando la dimensión formativa, el dominio teórico-metodológico, la concreción y la capacidad de proponer mejoras.";
     const instLines = wrapText(instTxt, font, 7.5, CONTENT_WIDTH);
     instLines.forEach((l, idx) => {
       page.drawText(l, {
@@ -283,7 +283,7 @@ export const imprimirFichaB4_3erAno = async (estudianteId) => {
         val: d.decidir,
         criterios: [
           "Asume las sugerencias y observaciones a los PDC elaborados.",
-          "Aplica acciones de manera oportuna para la mejora de la PEC de manera oportuna."
+          "Aplica acciones de manera oportuna para la mejora de las tareas de manera oportuna."
         ]
       }
     ];

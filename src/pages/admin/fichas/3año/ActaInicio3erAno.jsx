@@ -356,7 +356,7 @@ export const ActaInicio3erAno = ({ isOpen, onClose, fichaData, setFichaData, lis
                     <input type="text" value={formData.anos_escolaridad_asignado} onChange={(e) => handleChange('anos_escolaridad_asignado', e.target.value)} className="w-full border p-2 rounded-xl bg-white font-medium" placeholder="Ej. 1ro A, 2do B" />
                   </div>
                   <div className="sm:col-span-2">
-                    <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha de desarrollo de la PEC:</label>
+                    <label className="block font-bold text-slate-700 text-[10px] mb-1">Fecha de desarrollo de las tareas:</label>
                     <div className="flex gap-2 items-center">
                       <input type="date" value={formData.fecha_inicio_pec} onChange={(e) => handleChange('fecha_inicio_pec', e.target.value)} className="w-full border p-2 rounded-xl font-mono" />
                       <span className="font-bold text-slate-600">al</span>

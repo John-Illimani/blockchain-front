@@ -18,8 +18,8 @@ export const FichaB1_3erAno = ({ isOpen, onClose, fichaData, setFichaData, lista
   const config = CONFIGURACION_FICHAS[codigoFicha];
 
   const criteriosAntes = [
-    { key: 'c1', obsKey: 'obs_c1', etapa: 'Antes de la PEC', label: 'Presenta Planes de Desarrollo Curricular y otros documentos de apoyo requeridos para el desarrollo de la práctica.' },
-    { key: 'c2', obsKey: 'obs_c2', etapa: 'Antes de la PEC', label: 'Elabora la guía de concreción de cada PDC de manera clara, precisa y coherente con el proceso formativo.' }
+    { key: 'c1', obsKey: 'obs_c1', etapa: 'Antes de las tareas', label: 'Presenta Planes de Desarrollo Curricular y otros documentos de apoyo requeridos para el desarrollo de la práctica.' },
+    { key: 'c2', obsKey: 'obs_c2', etapa: 'Antes de las tareas', label: 'Elabora la guía de concreción de cada PDC de manera clara, precisa y coherente con el proceso formativo.' }
   ];
 
   const criteriosDurante = [
@@ -335,10 +335,10 @@ export const FichaB1_3erAno = ({ isOpen, onClose, fichaData, setFichaData, lista
                   CRITERIOS DE EVALUACIÓN Y OBSERVACIONES POR CRITERIO
                 </span>
 
-                {/* SECCIÓN 1: ANTES DE LA PEC */}
+                {/* SECCIÓN 1: ANTES de las tareas */}
                 <div className="space-y-3">
                   <span className="font-black text-[#801B28] text-[11px] uppercase tracking-wide block bg-rose-50/80 p-2 rounded-xl border border-rose-100">
-                    ANTES DE LA PEC
+                    ANTES de las tareas
                   </span>
                   {criteriosAntes.map(renderCriterioCard)}
                 </div>

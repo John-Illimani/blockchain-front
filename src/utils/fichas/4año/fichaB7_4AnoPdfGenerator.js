@@ -178,7 +178,7 @@ export const imprimirFichaB7_4toAno = async (estudianteId) => {
     cursorY -= 16;
 
     // 2. PARRAFO DESCRIPTIVO (9 pt Regular)
-    const desc = "El ECTG presenta un informe sobre los principales resultados del diagnóstico socioparticipativo, elaborado con apoyo de instrumentos de investigación y revisión documental. Se socializa a la comunidad educativa en la última semana de la PEC.";
+    const desc = "El ECTG presenta un informe sobre los principales resultados del diagnóstico socioparticipativo, elaborado con apoyo de instrumentos de investigación y revisión documental. Se socializa a la comunidad educativa en la última semana de las tareas.";
     const descLines = wrapText(desc, font, 9, CONTENT_WIDTH);
 
     descLines.forEach((line) => {

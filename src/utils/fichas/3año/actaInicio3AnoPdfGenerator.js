@@ -259,7 +259,7 @@ export const imprimirActaInicio3erAno = async (estudianteId) => {
     cursorY -= 16;
 
     // FECHAS CON FORMATO LIMPIO YYYY-MM-DD
-    const lblFechaPec = "Fecha de desarrollo de la PEC: del ";
+    const lblFechaPec = "Fecha de desarrollo de las tareas: del ";
     page.drawText(lblFechaPec, { x: MARGIN_LEFT, y: cursorY, size: 9, font, color: COLOR_TEXT });
     let fCursorX = MARGIN_LEFT + font.widthOfTextAtSize(lblFechaPec, 9);
 

@@ -280,7 +280,7 @@ export const imprimirCentralizador5toAno = async (estudianteId, blockchainData =
     hLine(page, MARGIN_LEFT, RIGHT_X, secTopY);
     hLine(page, MARGIN_LEFT, RIGHT_X, secTopY - secH);
 
-    const txtSecHeader = "EVALUACIÓN DE LA PEC";
+    const txtSecHeader = "EVALUACIÓN de las tareas";
     page.drawText(txtSecHeader, { x: CONTENT_CENTER_X - (fontBold.widthOfTextAtSize(txtSecHeader, 8.5) / 2), y: secTopY - 11, size: 8.5, font: fontBold, color: COLOR_WHITE });
 
     cursorY -= secH;

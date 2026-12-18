@@ -416,7 +416,7 @@ export const FichaC1_5toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
                       <input type="text" value={formData.curso_area} onChange={(e) => handleCampoChange('curso_area', e.target.value)} className="w-full border p-1.5 rounded-lg bg-white" />
                     </div>
                     <div>
-                      <label className="block text-[9px] font-bold text-slate-600">Desarrollo de la PEC (Fechas):</label>
+                      <label className="block text-[9px] font-bold text-slate-600">Desarrollo de las tareas (Fechas):</label>
                       <div className="flex gap-1 items-center">
                         <input type="date" value={formData.fecha_pec_inicio} onChange={(e) => handleCampoChange('fecha_pec_inicio', e.target.value)} className="w-full border p-1 rounded-lg text-[10px]" />
                         <span>al</span>

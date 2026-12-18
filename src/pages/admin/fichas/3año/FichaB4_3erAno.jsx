@@ -49,7 +49,7 @@ export const FichaB4_3erAno = ({ isOpen, onClose, fichaData, setFichaData, estud
       titulo: '4. DIMENSIÓN: DECIDIR',
       criterios: [
         'Asume las sugerencias y observaciones a los PDC elaborados.',
-        'Aplica acciones de manera oportuna para la mejora de la PEC.'
+        'Aplica acciones de manera oportuna para la mejora de las tareas.'
       ]
     }
   ];

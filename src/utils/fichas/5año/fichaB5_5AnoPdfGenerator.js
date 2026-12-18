@@ -210,7 +210,7 @@ export const imprimirFichaB5_5toAno = async (estudianteId) => {
     cursorY -= 18;
 
     // INSTRUCCIÓN SUPERIOR JUSTIFICADA
-    const instrText = "La/el docente guía realiza seguimiento a la/el estudiante integrante del ECTG, evaluando antes de la finalización de la PEC los siguientes criterios.";
+    const instrText = "La/el docente guía realiza seguimiento a la/el estudiante integrante del ECTG, evaluando antes de la finalización de las tareas los siguientes criterios.";
     const tokensInstr = plainTokens(instrText, font);
     cursorY = drawJustifiedParagraph(page, tokensInstr, {
       x: MARGIN_LEFT,

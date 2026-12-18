@@ -311,7 +311,7 @@ export const FichaB6_4toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
 
               {/* AVISO */}
               <div className="bg-blue-50/80 p-3 rounded-2xl border border-blue-200 text-slate-700 text-[11px] leading-relaxed">
-                La o el docente tutor/a acompañante debe realizar mínimamente dos seguimientos durante el desarrollo de la PEC. La ficha permite valorar avances, registrar observaciones y comprobar la respuesta del estudiante a las orientaciones recibidas.
+                La o el docente tutor/a acompañante debe realizar mínimamente dos seguimientos durante el desarrollo de las tareas. La ficha permite valorar avances, registrar observaciones y comprobar la respuesta del estudiante a las orientaciones recibidas.
               </div>
 
               {/* MATRIZ DE SEGUIMIENTO (TABLA CON 2 INPUTS POR DIMENSIÓN) */}

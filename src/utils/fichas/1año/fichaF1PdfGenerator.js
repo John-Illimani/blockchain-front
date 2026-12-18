@@ -190,7 +190,7 @@ export const imprimirFichaF1_1erAno = async (estudianteId) => {
     // --- FILAS Y CRITERIOS EVALUATIVOS (CONTENIDO EN 9 PT) ---
     const filasData = [
       {
-        actividad: "Plan de acción del\nEquipo Comunitario\nde la PEC.",
+        actividad: "Plan de acción del\nEquipo Comunitario\nde las tareas.",
         indicadores: [
           {
             text: "Elabora y presenta el plan de acción al docente de Investigación en base a información preliminar.",
@@ -206,7 +206,7 @@ export const imprimirFichaF1_1erAno = async (estudianteId) => {
         actividad: "Instrumentos\nvalidados.",
         indicadores: [
           {
-            text: "Elabora y presenta instrumentos sellados y validados pertinentes al contexto de la PEC.",
+            text: "Elabora y presenta instrumentos sellados y validados pertinentes al contexto de las tareas.",
             val: d.f1_criterio_3,
           },
           {

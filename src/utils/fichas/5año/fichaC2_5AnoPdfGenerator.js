@@ -332,7 +332,7 @@ export const imprimirFichaC2_5toAno = async (estudianteId) => {
     if (curVal) page.drawText(curVal.toUpperCase(), { x: MARGIN_LEFT + 230 + wCurLbl, y: iepcTopY - 33, size: 8, font: fontBold, color: COLOR_TEXT });
 
     // Fila 4: Desarrollo PEC
-    const lblPec1 = "Desarrollo de la PEC: Del ";
+    const lblPec1 = "Desarrollo de las tareas: Del ";
     page.drawText(lblPec1, { x: MARGIN_LEFT + 6, y: iepcTopY - 44, size: 8, font, color: COLOR_TEXT });
     const wPec1Lbl = font.widthOfTextAtSize(lblPec1, 8);
     drawDottedLine(page, MARGIN_LEFT + 6 + wPec1Lbl, MARGIN_LEFT + 220, iepcTopY - 46.5);

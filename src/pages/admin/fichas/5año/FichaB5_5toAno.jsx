@@ -271,7 +271,7 @@ export const FichaB5_5toAno = ({ isOpen, onClose, fichaData, setFichaData, estud
               
 
               <div className="bg-blue-50/80 p-3 rounded-2xl border border-blue-200 text-slate-700 text-[11px] leading-relaxed">
-                La/el docente guía realiza seguimiento a la/el estudiante integrante del ECTG, evaluando antes de la finalización de la PEC según las 4 dimensiones (SER, SABER, HACER y DECIDIR).
+                La/el docente guía realiza seguimiento a la/el estudiante integrante del ECTG, evaluando antes de la finalización de las tareas según las 4 dimensiones (SER, SABER, HACER y DECIDIR).
               </div>
 
               {/* MATRIZ DE EVALUACIÓN POR DIMENSIÓN (2 INPUTS POR ÁREA) */}

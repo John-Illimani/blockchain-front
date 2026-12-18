@@ -128,7 +128,7 @@ export const imprimirFichaF4_1erAno = async (estudianteId) => {
     cursorY -= 8;
 
     // Párrafo descriptivo superior (9 pt)
-    const descText = "La/el Docente Guía y la/el Director realiza seguimiento a la/el estudiante, evaluando la presente ficha, antes de la finalización de la PEC.";
+    const descText = "La/el Docente Guía y la/el Director realiza seguimiento a la/el estudiante, evaluando la presente ficha, antes de la finalización de las tareas.";
     const descLines = wrapText(descText, font, 9, CONTENT_WIDTH);
     
     descLines.forEach((line) => {

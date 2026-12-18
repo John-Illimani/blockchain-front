@@ -319,10 +319,10 @@ export const Centralizador5toAno = ({ isOpen, onClose, fichaData, setFichaData, 
                 </div>
               </div>
 
-              {/* MATRIZ DE EVALUACIÓN DE LA PEC */}
+              {/* MATRIZ DE EVALUACIÓN de las tareas */}
               <div className="bg-white p-4 rounded-2xl border border-slate-200 space-y-4">
                 <span className="font-extrabold text-slate-800 uppercase text-[11px] block border-b pb-2">
-                  EVALUACIÓN DE LA PEC POR ETAPAS
+                  EVALUACIÓN de las tareas POR ETAPAS
                 </span>
 
                 {etapasCentralizador.map((etapaGroup) => (

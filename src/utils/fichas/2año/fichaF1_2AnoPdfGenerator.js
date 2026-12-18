@@ -306,7 +306,7 @@ export const imprimirFichaF1_2doAno = async (estudianteId) => {
       height: topHeaderHeight,
       color: COLOR_MAIN_HEADER,
     });
-    const topHeaderText = "ETAPA PREPARATORIA (antes de la PEC)";
+    const topHeaderText = "ETAPA PREPARATORIA (antes de las tareas)";
     const topHeaderW = fontBold.widthOfTextAtSize(topHeaderText, 12);
     page.drawText(topHeaderText, {
       x: CONTENT_CENTER_X - topHeaderW / 2,
@@ -357,7 +357,7 @@ export const imprimirFichaF1_2doAno = async (estudianteId) => {
 
     const rowsData = [
       {
-        activity: "Plan de acción del Equipo Comunitario de la PEC",
+        activity: "Plan de acción del Equipo Comunitario de las tareas",
         indicators: [
           "Elabora y presenta el Plan de Acción al docente de Investigación, tomando como base a información preliminar recabada.",
           "El Plan de Acción contempla la observación a los tres escenarios geográficos: comunidad, UE/CEA/ CEE y aula."

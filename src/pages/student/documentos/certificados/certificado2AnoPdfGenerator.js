@@ -14,7 +14,7 @@ const FILAS_CENTRALIZADOR = [
   {
     etapaKey: "ETAPA\nPREPARATORIA\n(ANTES DE LA\nPEC)",
     etapaRows: 2,
-    actividad: "Plan de acción del equipo comunitario de la PEC.",
+    actividad: "Plan de acción del equipo comunitario de las tareas.",
     ficha: "F-1",
     fichaRows: 2,
     notaRows: 2,

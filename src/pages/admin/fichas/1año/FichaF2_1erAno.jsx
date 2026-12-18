@@ -303,7 +303,7 @@ export const FichaF2_1erAno = ({ isOpen, onClose, fichaData, setFichaData, lista
               <div className="bg-white p-4 rounded-2xl border border-slate-200 space-y-3 shadow-sm">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 border-b border-slate-200 pb-3">
                   <div>
-                    <label className="block font-extrabold text-slate-700 text-[10px] uppercase mb-1">Fecha de inicio de la PEC:</label>
+                    <label className="block font-extrabold text-slate-700 text-[10px] uppercase mb-1">Fecha de inicio de las tareas:</label>
                     <input
                       type="date"
                       value={formData.fecha_inicio_pec}
@@ -312,7 +312,7 @@ export const FichaF2_1erAno = ({ isOpen, onClose, fichaData, setFichaData, lista
                     />
                   </div>
                   <div>
-                    <label className="block font-extrabold text-slate-700 text-[10px] uppercase mb-1">Fecha de conclusión de la PEC:</label>
+                    <label className="block font-extrabold text-slate-700 text-[10px] uppercase mb-1">Fecha de conclusión de las tareas:</label>
                     <input
                       type="date"
                       value={formData.fecha_conclusion_pec}

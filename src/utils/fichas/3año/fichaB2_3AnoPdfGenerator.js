@@ -433,7 +433,7 @@ export const imprimirFichaB2_3erAno = async (estudianteId) => {
 
     const o1 = "La inasistencia a la PEC es motivo y/o causa para la retención en el año de formación.";
     const o2 = "Tres atrasos continuos o discontinuos se registrarán como una inasistencia, por tanto, queda automáticamente";
-    const o2_2 = "suspendido de la PEC.";
+    const o2_2 = "suspendido de las tareas.";
     const o3 = "Se otorgará licencia solo en casos excepcionales: embarazos, accidentes, cirugía y otros con respaldo documental que";
     const o3_2 = "debe ser presentado oportunamente.";
 

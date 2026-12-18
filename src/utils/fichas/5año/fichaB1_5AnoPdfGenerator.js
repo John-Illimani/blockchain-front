@@ -323,15 +323,15 @@ export const imprimirFichaB1_5toAno = async (estudianteId) => {
     const row3H = 22;
     const totalResH = row1H + row2H + row3H;
 
-    // Fila 1: Fechas de la PEC (Sin timestamps largos)
+    // Fila 1: Fechas de las tareas (Sin timestamps largos)
     hLine(page, MARGIN_LEFT, RIGHT_X, rTop);
     hLine(page, MARGIN_LEFT, RIGHT_X, rTop - row1H);
 
     const fInicioClean = formatOnlyDate(d.fecha_inicio_pec);
     const fConcClean = formatOnlyDate(d.fecha_conclusion_pec);
 
-    page.drawText(`Fecha de inicio de la PEC: ${fInicioClean}`, { x: MARGIN_LEFT + 6, y: rTop - 15, size: 8, font, color: COLOR_TEXT });
-    page.drawText(`Fecha de conclusión de la PEC: ${fConcClean}`, { x: MARGIN_LEFT + 185, y: rTop - 15, size: 8, font, color: COLOR_TEXT });
+    page.drawText(`Fecha de inicio de las tareas: ${fInicioClean}`, { x: MARGIN_LEFT + 6, y: rTop - 15, size: 8, font, color: COLOR_TEXT });
+    page.drawText(`Fecha de conclusión de las tareas: ${fConcClean}`, { x: MARGIN_LEFT + 185, y: rTop - 15, size: 8, font, color: COLOR_TEXT });
 
     const txtPorcLabel = "Porcentaje total de";
     const txtPorcLabel2 = "asistencia:";
